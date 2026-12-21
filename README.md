@@ -1,5 +1,10 @@
 # NdrParquet [![Build Status](https://github.com/timgentry/ndr_parquet/workflows/Test/badge.svg)](https://github.com/timgentry/ndr_parquet/actions?query=workflow%3Atest)
 
+> [!IMPORTANT]
+> **This repository has been archived.**
+>
+> This has been superseded by [belt](https://github.com/HealthDataInsight/belt). This repository is no longer maintained.
+
 Based on [Ollie Tulloch](https://github.com/ollietulloch)'s boilerplate MongoDB example, this generates parquet file(s) using [NdrImport](https://github.com/PublicHealthEngland/ndr_import) and [Apache Arrow](https://arrow.apache.org).
 
 ## Installation
